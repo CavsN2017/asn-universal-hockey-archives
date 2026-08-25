@@ -1,0 +1,568 @@
+{
+  "schemaVersion": "ASN-UHA-1.0",
+  "generatedAt": "2026-08-24T19:14:00-06:00",
+  "brand": {
+    "name": "ASN Universal Hockey Archives",
+    "shortName": "ASN UHA",
+    "tagline": "The history of the hockey universe."
+  },
+  "universe": {
+    "name": "ASN Universal Hockey Universe",
+    "status": "pre-canon",
+    "firstSeason": "1909-10",
+    "currentDate": "1910-01-05",
+    "gamerName": "John",
+    "canonicalGames": 0,
+    "note": "The public archive begins when the first reviewed KEEPER is committed."
+  },
+  "statStandard": {
+    "referenceEngine": "Statis Pro Hockey",
+    "principle": "Statis Pro defines the Universal Core statistical language. Other engines must provide compatible complete output before certification.",
+    "provenanceTypes": [
+      "native",
+      "derived",
+      "simulated"
+    ],
+    "core": {
+      "team": [
+        "SOG",
+        "SV",
+        "PIM",
+        "PP_OPP",
+        "PP_G",
+        "FOW",
+        "FOL"
+      ],
+      "skater": [
+        "GP",
+        "G",
+        "A",
+        "PTS",
+        "SOG",
+        "PIM",
+        "FOW",
+        "FOL"
+      ],
+      "goalie": [
+        "GP",
+        "GS",
+        "W",
+        "L",
+        "T",
+        "OTL",
+        "SA",
+        "SV",
+        "GA",
+        "SVP",
+        "GAA",
+        "SO"
+      ]
+    },
+    "extensions": {
+      "Statis Pro Hockey": [
+        "ON_TGT"
+      ]
+    }
+  },
+  "engines": [
+    {
+      "id": "statis-pro-hockey",
+      "name": "Statis Pro Hockey",
+      "status": "reference-standard",
+      "certification": "certified",
+      "notes": "Reference engine and historical coverage baseline."
+    }
+  ],
+  "seasons": [
+    {
+      "id": "NHA-1909-10",
+      "league": "NHA",
+      "season": "1909-10",
+      "name": "1909-10 NHA",
+      "status": "active",
+      "officialGames": 42,
+      "preResetGames": 3,
+      "scheduleGames": 45,
+      "regulationPeriods": 2,
+      "periodMinutes": 30,
+      "standingsSystem": "W-L",
+      "notes": [
+        "Three opening NHA games are retained in the Universe timeline but excluded from official standings."
+      ]
+    }
+  ],
+  "teams": [
+    {
+      "id": "NHA-COB",
+      "code": "COB",
+      "name": "Cobalt Silver Kings",
+      "league": "NHA",
+      "activeFrom": "1909-10",
+      "slug": "cobalt-silver-kings"
+    },
+    {
+      "id": "NHA-HAI",
+      "code": "HAI",
+      "name": "Haileybury Hockey Club",
+      "league": "NHA",
+      "activeFrom": "1909-10",
+      "slug": "haileybury-hockey-club"
+    },
+    {
+      "id": "NHA-LES",
+      "code": "LES",
+      "name": "Les Canadiens",
+      "league": "NHA",
+      "activeFrom": "1909-10",
+      "slug": "les-canadiens"
+    },
+    {
+      "id": "NHA-MSH",
+      "code": "MSH",
+      "name": "Montreal Shamrocks",
+      "league": "NHA",
+      "activeFrom": "1909-10",
+      "slug": "montreal-shamrocks"
+    },
+    {
+      "id": "NHA-MWA",
+      "code": "MWA",
+      "name": "Montreal Wanderers",
+      "league": "NHA",
+      "activeFrom": "1909-10",
+      "slug": "montreal-wanderers"
+    },
+    {
+      "id": "NHA-OTT",
+      "code": "OTT",
+      "name": "Ottawa Senators",
+      "league": "NHA",
+      "activeFrom": "1909-10",
+      "slug": "ottawa-senators"
+    },
+    {
+      "id": "NHA-REN",
+      "code": "REN",
+      "name": "Renfrew Creamery Kings",
+      "league": "NHA",
+      "activeFrom": "1909-10",
+      "slug": "renfrew-creamery-kings"
+    }
+  ],
+  "schedule": [
+    {
+      "id": "NHA-1909-10-1910-01-05-COB-LES",
+      "date": "1910-01-05",
+      "awayTeam": "Cobalt Silver Kings",
+      "homeTeam": "Les Canadiens",
+      "countsInStandings": false,
+      "classification": "pre-reset",
+      "note": "Pre-reset NHA game; result was later thrown out of standings."
+    },
+    {
+      "id": "NHA-1909-10-1910-01-08-COB-MON",
+      "date": "1910-01-08",
+      "awayTeam": "Cobalt Silver Kings",
+      "homeTeam": "Montreal Wanderers",
+      "countsInStandings": false,
+      "classification": "pre-reset",
+      "note": "Pre-reset NHA game; result was later thrown out of standings."
+    },
+    {
+      "id": "NHA-1909-10-1910-01-12-COB-REN",
+      "date": "1910-01-12",
+      "awayTeam": "Cobalt Silver Kings",
+      "homeTeam": "Renfrew Creamery Kings",
+      "countsInStandings": false,
+      "classification": "pre-reset",
+      "note": "Pre-reset NHA game; result was later thrown out of standings."
+    },
+    {
+      "id": "NHA-1909-10-1910-01-15-REN-MON",
+      "date": "1910-01-15",
+      "awayTeam": "Renfrew Creamery Kings",
+      "homeTeam": "Montreal Wanderers",
+      "countsInStandings": true,
+      "classification": "official",
+      "note": ""
+    },
+    {
+      "id": "NHA-1909-10-1910-01-15-MON-OTT",
+      "date": "1910-01-15",
+      "awayTeam": "Montreal Shamrocks",
+      "homeTeam": "Ottawa Senators",
+      "countsInStandings": true,
+      "classification": "official",
+      "note": ""
+    },
+    {
+      "id": "NHA-1909-10-1910-01-18-COB-HAI",
+      "date": "1910-01-18",
+      "awayTeam": "Cobalt Silver Kings",
+      "homeTeam": "Haileybury Hockey Club",
+      "countsInStandings": true,
+      "classification": "official",
+      "note": ""
+    },
+    {
+      "id": "NHA-1909-10-1910-01-19-LES-REN",
+      "date": "1910-01-19",
+      "awayTeam": "Les Canadiens",
+      "homeTeam": "Renfrew Creamery Kings",
+      "countsInStandings": true,
+      "classification": "official",
+      "note": ""
+    },
+    {
+      "id": "NHA-1909-10-1910-01-22-LES-OTT",
+      "date": "1910-01-22",
+      "awayTeam": "Les Canadiens",
+      "homeTeam": "Ottawa Senators",
+      "countsInStandings": true,
+      "classification": "official",
+      "note": ""
+    },
+    {
+      "id": "NHA-1909-10-1910-01-22-REN-MON",
+      "date": "1910-01-22",
+      "awayTeam": "Renfrew Creamery Kings",
+      "homeTeam": "Montreal Shamrocks",
+      "countsInStandings": true,
+      "classification": "official",
+      "note": "Historical game was abandoned after regulation and ultimately accepted as a tie."
+    },
+    {
+      "id": "NHA-1909-10-1910-01-22-MON-HAI",
+      "date": "1910-01-22",
+      "awayTeam": "Montreal Wanderers",
+      "homeTeam": "Haileybury Hockey Club",
+      "countsInStandings": true,
+      "classification": "official",
+      "note": ""
+    },
+    {
+      "id": "NHA-1909-10-1910-01-25-MON-COB",
+      "date": "1910-01-25",
+      "awayTeam": "Montreal Wanderers",
+      "homeTeam": "Cobalt Silver Kings",
+      "countsInStandings": true,
+      "classification": "official",
+      "note": ""
+    },
+    {
+      "id": "NHA-1909-10-1910-01-25-HAI-MON",
+      "date": "1910-01-25",
+      "awayTeam": "Haileybury Hockey Club",
+      "homeTeam": "Montreal Shamrocks",
+      "countsInStandings": true,
+      "classification": "official",
+      "note": ""
+    },
+    {
+      "id": "NHA-1909-10-1910-01-26-OTT-LES",
+      "date": "1910-01-26",
+      "awayTeam": "Ottawa Senators",
+      "homeTeam": "Les Canadiens",
+      "countsInStandings": true,
+      "classification": "official",
+      "note": ""
+    },
+    {
+      "id": "NHA-1909-10-1910-01-28-MON-REN",
+      "date": "1910-01-28",
+      "awayTeam": "Montreal Shamrocks",
+      "homeTeam": "Renfrew Creamery Kings",
+      "countsInStandings": true,
+      "classification": "official",
+      "note": ""
+    },
+    {
+      "id": "NHA-1909-10-1910-01-29-HAI-OTT",
+      "date": "1910-01-29",
+      "awayTeam": "Haileybury Hockey Club",
+      "homeTeam": "Ottawa Senators",
+      "countsInStandings": true,
+      "classification": "official",
+      "note": ""
+    },
+    {
+      "id": "NHA-1909-10-1910-02-01-HAI-MON",
+      "date": "1910-02-01",
+      "awayTeam": "Haileybury Hockey Club",
+      "homeTeam": "Montreal Wanderers",
+      "countsInStandings": true,
+      "classification": "official",
+      "note": ""
+    },
+    {
+      "id": "NHA-1909-10-1910-02-02-LES-MON",
+      "date": "1910-02-02",
+      "awayTeam": "Les Canadiens",
+      "homeTeam": "Montreal Shamrocks",
+      "countsInStandings": true,
+      "classification": "official",
+      "note": ""
+    },
+    {
+      "id": "NHA-1909-10-1910-02-04-HAI-REN",
+      "date": "1910-02-04",
+      "awayTeam": "Haileybury Hockey Club",
+      "homeTeam": "Renfrew Creamery Kings",
+      "countsInStandings": true,
+      "classification": "official",
+      "note": ""
+    },
+    {
+      "id": "NHA-1909-10-1910-02-05-MON-MON",
+      "date": "1910-02-05",
+      "awayTeam": "Montreal Shamrocks",
+      "homeTeam": "Montreal Wanderers",
+      "countsInStandings": true,
+      "classification": "official",
+      "note": ""
+    },
+    {
+      "id": "NHA-1909-10-1910-02-05-OTT-COB",
+      "date": "1910-02-05",
+      "awayTeam": "Ottawa Senators",
+      "homeTeam": "Cobalt Silver Kings",
+      "countsInStandings": true,
+      "classification": "official",
+      "note": ""
+    },
+    {
+      "id": "NHA-1909-10-1910-02-07-HAI-LES",
+      "date": "1910-02-07",
+      "awayTeam": "Haileybury Hockey Club",
+      "homeTeam": "Les Canadiens",
+      "countsInStandings": true,
+      "classification": "official",
+      "note": ""
+    },
+    {
+      "id": "NHA-1909-10-1910-02-09-MON-MON",
+      "date": "1910-02-09",
+      "awayTeam": "Montreal Wanderers",
+      "homeTeam": "Montreal Shamrocks",
+      "countsInStandings": true,
+      "classification": "official",
+      "note": ""
+    },
+    {
+      "id": "NHA-1909-10-1910-02-09-OTT-HAI",
+      "date": "1910-02-09",
+      "awayTeam": "Ottawa Senators",
+      "homeTeam": "Haileybury Hockey Club",
+      "countsInStandings": true,
+      "classification": "official",
+      "note": ""
+    },
+    {
+      "id": "NHA-1909-10-1910-02-12-MON-HAI",
+      "date": "1910-02-12",
+      "awayTeam": "Montreal Shamrocks",
+      "homeTeam": "Haileybury Hockey Club",
+      "countsInStandings": true,
+      "classification": "official",
+      "note": ""
+    },
+    {
+      "id": "NHA-1909-10-1910-02-12-REN-OTT",
+      "date": "1910-02-12",
+      "awayTeam": "Renfrew Creamery Kings",
+      "homeTeam": "Ottawa Senators",
+      "countsInStandings": true,
+      "classification": "official",
+      "note": ""
+    },
+    {
+      "id": "NHA-1909-10-1910-02-12-MON-LES",
+      "date": "1910-02-12",
+      "awayTeam": "Montreal Wanderers",
+      "homeTeam": "Les Canadiens",
+      "countsInStandings": true,
+      "classification": "official",
+      "note": ""
+    },
+    {
+      "id": "NHA-1909-10-1910-02-15-MON-COB",
+      "date": "1910-02-15",
+      "awayTeam": "Montreal Shamrocks",
+      "homeTeam": "Cobalt Silver Kings",
+      "countsInStandings": true,
+      "classification": "official",
+      "note": ""
+    },
+    {
+      "id": "NHA-1909-10-1910-02-15-REN-LES",
+      "date": "1910-02-15",
+      "awayTeam": "Renfrew Creamery Kings",
+      "homeTeam": "Les Canadiens",
+      "countsInStandings": true,
+      "classification": "official",
+      "note": ""
+    },
+    {
+      "id": "NHA-1909-10-1910-02-19-OTT-MON",
+      "date": "1910-02-19",
+      "awayTeam": "Ottawa Senators",
+      "homeTeam": "Montreal Wanderers",
+      "countsInStandings": true,
+      "classification": "official",
+      "note": ""
+    },
+    {
+      "id": "NHA-1909-10-1910-02-19-REN-COB",
+      "date": "1910-02-19",
+      "awayTeam": "Renfrew Creamery Kings",
+      "homeTeam": "Cobalt Silver Kings",
+      "countsInStandings": true,
+      "classification": "official",
+      "note": ""
+    },
+    {
+      "id": "NHA-1909-10-1910-02-22-REN-HAI",
+      "date": "1910-02-22",
+      "awayTeam": "Renfrew Creamery Kings",
+      "homeTeam": "Haileybury Hockey Club",
+      "countsInStandings": true,
+      "classification": "official",
+      "note": ""
+    },
+    {
+      "id": "NHA-1909-10-1910-02-23-OTT-MON",
+      "date": "1910-02-23",
+      "awayTeam": "Ottawa Senators",
+      "homeTeam": "Montreal Shamrocks",
+      "countsInStandings": true,
+      "classification": "official",
+      "note": ""
+    },
+    {
+      "id": "NHA-1909-10-1910-02-24-LES-COB",
+      "date": "1910-02-24",
+      "awayTeam": "Les Canadiens",
+      "homeTeam": "Cobalt Silver Kings",
+      "countsInStandings": true,
+      "classification": "official",
+      "note": ""
+    },
+    {
+      "id": "NHA-1909-10-1910-02-25-MON-REN",
+      "date": "1910-02-25",
+      "awayTeam": "Montreal Wanderers",
+      "homeTeam": "Renfrew Creamery Kings",
+      "countsInStandings": true,
+      "classification": "official",
+      "note": ""
+    },
+    {
+      "id": "NHA-1909-10-1910-02-26-COB-OTT",
+      "date": "1910-02-26",
+      "awayTeam": "Cobalt Silver Kings",
+      "homeTeam": "Ottawa Senators",
+      "countsInStandings": true,
+      "classification": "official",
+      "note": ""
+    },
+    {
+      "id": "NHA-1909-10-1910-02-26-LES-HAI",
+      "date": "1910-02-26",
+      "awayTeam": "Les Canadiens",
+      "homeTeam": "Haileybury Hockey Club",
+      "countsInStandings": true,
+      "classification": "official",
+      "note": ""
+    },
+    {
+      "id": "NHA-1909-10-1910-03-02-COB-MON",
+      "date": "1910-03-02",
+      "awayTeam": "Cobalt Silver Kings",
+      "homeTeam": "Montreal Wanderers",
+      "countsInStandings": true,
+      "classification": "official",
+      "note": ""
+    },
+    {
+      "id": "NHA-1909-10-1910-03-05-MON-OTT",
+      "date": "1910-03-05",
+      "awayTeam": "Montreal Wanderers",
+      "homeTeam": "Ottawa Senators",
+      "countsInStandings": true,
+      "classification": "official",
+      "note": ""
+    },
+    {
+      "id": "NHA-1909-10-1910-03-05-COB-LES",
+      "date": "1910-03-05",
+      "awayTeam": "Cobalt Silver Kings",
+      "homeTeam": "Les Canadiens",
+      "countsInStandings": true,
+      "classification": "official",
+      "note": ""
+    },
+    {
+      "id": "NHA-1909-10-1910-03-08-COB-MON",
+      "date": "1910-03-08",
+      "awayTeam": "Cobalt Silver Kings",
+      "homeTeam": "Montreal Shamrocks",
+      "countsInStandings": true,
+      "classification": "official",
+      "note": ""
+    },
+    {
+      "id": "NHA-1909-10-1910-03-08-OTT-REN",
+      "date": "1910-03-08",
+      "awayTeam": "Ottawa Senators",
+      "homeTeam": "Renfrew Creamery Kings",
+      "countsInStandings": true,
+      "classification": "official",
+      "note": ""
+    },
+    {
+      "id": "NHA-1909-10-1910-03-09-LES-MON",
+      "date": "1910-03-09",
+      "awayTeam": "Les Canadiens",
+      "homeTeam": "Montreal Wanderers",
+      "countsInStandings": true,
+      "classification": "official",
+      "note": ""
+    },
+    {
+      "id": "NHA-1909-10-1910-03-11-MON-LES",
+      "date": "1910-03-11",
+      "awayTeam": "Montreal Shamrocks",
+      "homeTeam": "Les Canadiens",
+      "countsInStandings": true,
+      "classification": "official",
+      "note": ""
+    },
+    {
+      "id": "NHA-1909-10-1910-03-11-COB-REN",
+      "date": "1910-03-11",
+      "awayTeam": "Cobalt Silver Kings",
+      "homeTeam": "Renfrew Creamery Kings",
+      "countsInStandings": true,
+      "classification": "official",
+      "note": ""
+    },
+    {
+      "id": "NHA-1909-10-1910-03-15-HAI-COB",
+      "date": "1910-03-15",
+      "awayTeam": "Haileybury Hockey Club",
+      "homeTeam": "Cobalt Silver Kings",
+      "countsInStandings": true,
+      "classification": "official",
+      "note": ""
+    }
+  ],
+  "games": [],
+  "hallOfFame": [],
+  "timeline": [],
+  "records": [],
+  "gamerHistory": {
+    "gamesPlayed": 0,
+    "firstGameId": null,
+    "milestones": []
+  }
+}

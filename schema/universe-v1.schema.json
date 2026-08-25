@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://asn.example/schema/universe-v1.json",
+  "title": "ASN Universal Hockey Archives Universe v1",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "universe",
+    "statStandard",
+    "engines",
+    "seasons",
+    "teams",
+    "schedule",
+    "games"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "ASN-UHA-1.0"
+    },
+    "generatedAt": {
+      "type": "string"
+    },
+    "brand": {
+      "type": "object"
+    },
+    "universe": {
+      "type": "object"
+    },
+    "statStandard": {
+      "type": "object"
+    },
+    "engines": {
+      "type": "array"
+    },
+    "seasons": {
+      "type": "array"
+    },
+    "teams": {
+      "type": "array"
+    },
+    "schedule": {
+      "type": "array"
+    },
+    "games": {
+      "type": "array",
+      "items": {
+        "$ref": "universal-game-record-v1.schema.json"
+      }
+    },
+    "hallOfFame": {
+      "type": "array"
+    },
+    "timeline": {
+      "type": "array"
+    },
+    "records": {
+      "type": "array"
+    },
+    "gamerHistory": {
+      "type": "object"
+    }
+  }
+}
